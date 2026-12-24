@@ -1,6 +1,6 @@
-# Eric Ishimwe, senior UX/UI designer
+# King Eric Gallery
 
-My portfolio: 21 redesigned web and mobile products, with every screen included.
+The portfolio of Eric Ishimwe, senior UX/UI designer: 21 redesigned web and mobile products, with every screen included.
 
 **See it live:** https://eric-20.github.io
 
